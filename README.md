@@ -1,6 +1,7 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
 
 
+
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
@@ -144,4 +145,5 @@ print("Output:", plan)
 
 ## RESULT:
 
-Thus, the Classical Planning Algorithm was successfully implemented using Python, and the plan to reach the goal state was generated 
+Thus, the Classical Planning Algorithm was successfully implemented using Python, and the plan to reach the goal state was generated successfully.
+
