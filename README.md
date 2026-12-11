@@ -144,5 +144,4 @@ print("Output:", plan)
 
 ## RESULT:
 
-Thus, the Classical Planning Algorithm was successfully implemented using Python, and the plan to reach the goal state was generated successfully.
-
+Thus, the Classical Planning Algorithm was successfully implemented using Python, and the plan to reach the goal state was generated 
